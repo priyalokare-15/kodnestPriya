@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom in js</title>
+</head>
+<body>
+    <h1 id="heading">Heading</h1>
+    <h2 id="h">HEading</h2>
+    <p class="p"> para 1</p>
+    <p>para 2</p>
+    <p class="p">para 3</p>
+    <p>para 4</p>
+    <button onclick="change()">click for change</button>
+    <script>
+        document.getElementsByClassName("p");
+        const paras = document.getElementsByClassName("p");
+                for(i=0;i<paras.length;i++){
+            paras[i].style.backgroundColor = "blue";
+            paras[i].style.fontWeight = "bold";
+            paras[i].innertext="odd para";
+         }
+        function change(){
+        document.getElementsByTagName("p")[1].style.color = "red";
+        document.getElementsByTagName("p")[0].style.color = "yellow";//paragraph 2 will change index number cinsiderds
+         const para = document.getElementsByTagName("p");
+         for(i=0;i<para.length;i++){
+            para[i].style.backgroundColor = "cyan";
+            para[i].style.fontSize = "30px";
+         }
+         document.getElementById("heading").textContent="DOM in javascript";
+         document.getElementById("h").innerHTML= "<i>DOM JS</i>";
+        }
+    </script>
+</body>
+</html>

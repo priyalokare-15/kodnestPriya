@@ -1,0 +1,162 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.photo {
+  background: linear-gradient(135deg, #6C63FF, #46C2CB);
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px 60px;
+}
+.photo-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  margin-bottom: 15px;
+}
+.photo h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.photo p {
+  font-size: 1.2rem;
+}
+
+.about {
+  padding: 50px 20px;
+  text-align: center;
+}
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+.about p {
+  color: #555;
+  line-height: 1.6;
+}
+
+
+.education {
+  padding: 50px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+.education h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+.timeline {
+  max-width: 600px;
+  margin: auto;
+  text-align: left;
+}
+.timeline-item {
+  border-left: 3px solid #6C63FF;
+  padding-left: 20px;
+  margin-bottom: 30px;
+  position: relative;
+}
+.timeline-item::before {
+  content: '';
+  width: 15px;
+  height: 15px;
+  background: #6C63FF;
+  border-radius: 50%;
+  position: absolute;
+  left: -9px;
+  top: 0;
+}
+.timeline-item h3 {
+  color: #6C63FF;
+}
+.timeline-item h4 {
+  margin: 5px 0;
+  color: #333;
+}
+.timeline-item p {
+  color: #555;
+}
+
+
+.skills {
+  padding: 50px 20px;
+  text-align: center;
+}
+.skills h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  max-width: 600px;
+  margin: auto;
+}
+.skill {
+  background: #6C63FF;
+  color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+.skill:hover {
+  background: #46C2CB;
+}
+
+
+.contact {
+  padding: 50px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+.contact h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+form input, form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+form button {
+  background: #6C63FF;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+form button:hover {
+  background: #46C2CB;
+}
+
+
+footer {
+  background: #6C63FF;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}

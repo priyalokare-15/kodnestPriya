@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1rem;
+      color: #ddd;
+    }
+    nav {
+      background: #444;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: #fff;
+      padding: 14px 20px;
+      display: block;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #666;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+    }
+    section h2 {
+      margin-bottom: 10px;
+      color: #333;
+      border-bottom: 2px solid #f4f4f4;
+      padding-bottom: 5px;
+    }
+    .education ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .education li {
+      background: #fafafa;
+      margin-bottom: 10px;
+      padding: 10px;
+      border-left: 4px solid #333;
+      border-radius: 5px;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project {
+      background: #fafafa;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+    .project:hover {
+      transform: translateY(-5px);
+    }
+    .contact form {
+      display: flex;
+      flex-direction: column;
+    }
+    .contact input, .contact textarea {
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    .contact button {
+      padding: 10px;
+      background: #333;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .contact button:hover {
+      background: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: #fff;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PRIYA LOKARE</h1>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I'm Priya, a practical and detail-driven web developer passionate about building real-world solutions. I specialize in HTML, CSS, JavaScript, Java, and SQL, and I thrive on optimizing both code and workflow. Whether it's refining validation logic or customizing my IDE layout, I love finding smarter ways to work. My goal is to create clean, responsive applications while continuously improving the development process. Let's build something efficient and impactful
+       
+      </p>
+    </section>
+
+    <section id="education" class="education">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>Degree:</strong> Sangolli rayanna first grade constituent College belagavi , Rani Chennamma University Belagavi , Science — B.Sc. Computer Science (2022-2025)</li>
+        <li><strong>School:</strong>Morarji Desai Residential School Mandolli Belagavi School — SSLC (2018-2020)</li>
+        <li><strong>PUC:</strong>Bharatesh pu college belagavi — PUC (2020-2022)</li>
+      </ul>
+    </section>
+
+        <div class="project">
+          <h3>Project </h3>
+          <p>A digital menu for a canteen or food stall with items prices and images responsive and attractive using HTML and CSS</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Priya Lokare" required>
+        <input type="email" placeholder="priyalokare41@gmail.com" required>
+        <textarea rows="4" placeholder="" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 Your Name. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

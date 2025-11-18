@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pop ups</title>
+</head>
+<body>
+    <h1>Pop ups in JS</h1>
+    <script>
+        // alert
+        alert("you opened chrome browser");
+
+        //confirm 
+        let result = confirm("Do you want to delete this item?");
+        console.log(result);
+            if (result) {
+            document.writeln("User clicked OK");
+            } else {
+            document.writeln("User clicked Cancel");
+            }
+            document.writeln("<br>");
+        //prompt
+        let name = prompt("Enter your name");
+        document.writeln("Hello " , name);
+             // write a program to find a number to add by colleting number from user//
+             // Get input from the user
+let num1 = parseFloat(prompt("Enter the first number:"));
+let num2 = parseFloat(prompt("Enter the second number:"));
+let sum = num1 + num2;
+alert("The sum is: " + sum);
+let num11 = (prompt("Enter the first number:"));
+let num22 = (prompt("Enter the second number:"));
+let sum0 = num11 + num22;
+alert("The sum is: " + sum0);
+do {
+    pin = parseInt(prompt("Enter your ATM PIN:"));
+} while (pin !== "1234");
+
+console.log("Access granted.");
+
+    </script>
+</body>
+</html>

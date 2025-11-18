@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions in js</title>
+</head>
+<body>
+    <script>|
+        function addNumbers() {
+            let a = 10;
+            let b = 20;
+            let sum = a+ b;
+            document.writeln("sum", sum);
+        }
+        addNumbers();
+
+        //function with no input and output//
+        function addNumbers() {
+            let a = 11;
+            let b = 23;
+            let sum = a+ b;
+            return sum;
+        }
+        document.writeln(addNumbers());
+
+        //function with input and no output//
+        function addNumbers(a, b) {
+            let sum=a+b;
+            document.writeln("sum is: ", sum);
+        }
+        addNumbers(10,40);
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+/* parent container*/
+.container {
+    border: 2px solid red;
+    width: 600px;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+   align-items: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-content: first baseline;
+    
+}
+/* child container*/
+.container div {
+    width: 100px;
+    height: 50px;
+    border: 2px solid greenyellow;
+    background-color: azure;
+}
+#div1 {
+    flex-grow: 1;
+    flex-basis: 100px;
+    order: 4;
+}
+#div2 {
+    flex-grow: 4;
+    flex-basis: 100px;
+      order: 3;
+      align-self: flex-start;
+}
+#div3 {
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 100px;
+      order: 1;
+      align-self: flex-end;
+
+}
+#div4 {
+    flex-grow: 5;
+    flex-shrink: 5;
+    flex-basis: 100px;
+      order: 2;
+      align-self: center;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM in JS</title>
+</head>
+<body>
+    <h1 id="heading">Heading</h1>
+    <h2 id="h">Heading</h2>
+    <p class="p">para</p>
+    <p class="p">Para 1</p>
+    <p>Para 2</p>
+    <p class="p">Para 3</p>
+    <p>Para 4</p>
+
+    <button onclick="change()">click for change</button>
+
+    <script>
+        //document.getElementById("heading").textContent = "hello javascript!!";
+        const h1=document.getElementById("heading");
+        h1.innerHTML="<i>Hello javascript</i>";
+        h1.style.color="red";
+        h1.style.backgroundColor="pink";
+        h1.style.fontSize="30px";
+
+
+
+        document.querySelector("#h").style.backgroundColor = "purple";
+        const para = document.querySelectorAll(".p");
+        for(let i = 0; i<para.length; i++) {
+            para[i].style.backgroundColor = "pink";
+        }
+
+        // const paras = document.getElementsByClassName("p");
+        // for(i = 0; i<paras.length; i++){
+        //     paras[i].style.backgroundColor = "yellow";
+        //     paras[i].style.fontWeight = "bold";
+        //     paras[i].innerText = "Odd para";
+        // }
+function change(){
+        document.getElementsByTagName("p")[0].style.color = "red"; //1 para
+        document.getElementsByTagName("p")[1].style.color = "yellow";// 2 para
+        document.getElementsByTagName("p")[3].style.backgroundColor = "cyan";// 4 para
+        
+        const para = document.getElementsByTagName("p");
+        for(i = 0; i<para.length; i++){
+            para[i].style.backgroundColor = "cyan";
+            para[i].style.fontSize = "30px";
+        }
+        document.getElementById("heading").textContent = "DOM in javascript";
+        document.getElementById("h").innerHTML = "<i>DOM JS</i>";
+    }
+    </script>
+    
+</body>
+</html>

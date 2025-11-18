@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Form</title>
+</head>
+<body>
+  <h2>Login Form</h2>
+  <form action="/login" method="post">
+    <!-- First Name -->
+    <label for="firstName">First Name:</label><br>
+    <input type="text" id="firstName" name="firstName" required><br><br>
+
+    <!-- Last Name -->
+    <label for="lastName">Last Name:</label><br>
+    <input type="text" id="lastName" name="lastName" required><br><br>
+
+    <!-- Gender (Radio Buttons) -->
+    <label>Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="male" required>
+    <label for="male">Male</label><br>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label><br>
+    <input type="radio" id="other" name="gender" value="other">
+    <label for="other">Other</label><br><br>
+
+    <!-- Username -->
+    <label for="username">Username:</label><br>
+    <input type="text" id="username" name="username"><br><br>
+
+    <!-- Password -->
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password"  pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,}$"autocomplete="off" title="atleast 8 characters"><br><br>
+><br><br>
+
+    <!-- Terms Checkbox -->
+    <input type="checkbox" id="terms" name="terms" >
+    <label for="terms">I agree to the terms and conditions</label><br><br>
+    <label for="phone">phone number:</label>
+<input type="tel" id="phone" pattern="^\d{3}-\d{4}-\d{3}$"><br><br>
+<label for="email">Email</label><br>
+<input type="email" id="email" name="email" pattern="^[a-zA-Z0-9._%+]+@[a-zA-Z0-9.-]+\[a-zA-Z]{2,5}$"><br><br>
+
+
+    <!-- Submit Button -->
+    <input type="submit" value="Login">
+  </form>
+</body>
+</html>

@@ -1,0 +1,20 @@
+p {
+    color: pink;
+    background-color: burlywood;
+}
+h1 {
+    color: blue;
+}
+#head {
+    background-color: brown;
+}
+.pod {
+    text-align: end;
+}
+p,h1{
+    background-color: azure;
+
+}
+* {
+    background-color: aqua;
+}

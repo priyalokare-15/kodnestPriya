@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation in css</title>
+    <style>
+        body {
+            width: 100px;
+            height: 100px;
+           
+            background-color: yellow;
+            animation-name: example;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+        }
+        h1 {
+            animation-name: fadeIn;
+            animation-name: fadeOut;
+            animation-duration: 12s;
+        }
+        @keyframes example {
+           0% {background-color: red;}
+            25%{background-color: aqua;}
+            50%{background-color: orange;}
+            75%{background-color: blue;}
+             82%{background-color: aquamarine;}
+            100%{background-color: darkgray;}
+            /*particular time  0% to somthing*/ 
+        }
+       
+        
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+            }
+           100% {
+            opacity: 1;
+           }
+        }
+         @keyframes fadeOut {
+            0%{
+                opacity: 1;
+            }
+           100% {
+            opacity: 0;
+           }
+        }
+    </style>
+</head>
+<body>
+    <h1>
+       hello priya 
+    </h1>
+</body>
+</html>

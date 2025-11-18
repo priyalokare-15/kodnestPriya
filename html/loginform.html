@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="../css/loginform.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Login / Sign Up</h1>
+        <div id="message"></div>
+        <form id="loginForm" action="#" method="post">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="un" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter password" title="Password must be at least 6 characters" required>
+                <button type="button" id="togglePassword">Show</button>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" title="Enter a valid email address" required>
+            </div>
+            <div class="form-group">
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" min="1" max="120">
+            </div>
+            <div class="form-group">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember">Remember me</label>
+            </div>
+            <div class="form-group">
+                <a href="#" id="forgotPassword">Forgot password?</a>
+            </div>
+            <button type="submit" id="signinBtn">Sign In</button>
+            <button type="submit" id="signupBtn">Sign Up</button>
+            <div>
+                <label>choose tech
+                <input type="checkbox">HTML
+                </label>
+                <label>
+                <input type="checkbox">css
+                </label>
+                <label>
+                <input type="checkbox">js
+                </label>
+            </div>
+        </form>
+    </div>
+    <script src="../js/loginform.js"></script>
+</body>
+</html>
